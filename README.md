@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi, I'm NITIN 
 
-<!--
-**nitinchahar13-sys/nitinchahar13-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
+Btech cse @ VIT Bhopal and I am a passionate engineering student currently pursuing my degree in computer science . I am interested in technology and always eager to learn new skills and improve my knowledge in programming and development.
 
-Here are some ideas to get you started:
+## 🧑‍💻 Tech Stack
+- 💻 Python  
+- 💻 C++ (Learning)  
+- 🌐 Basic Web Development (HTML)  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm Learning
+- Data Structures and Algorithms  
+- Problem Solving  
+- Software Development  
+
+## 🎯 Goals
+I aim to become a skilled software developer and work on real-world projects that solve meaningful problems.
+
+## 📫 Connect With Me
+- 📧 Email: nitinchahar13@gmail.com  
+- 💼 LinkedIn: www.linkedin.com/in/nitin-kumar-aa187b256 
+- 🐙 GitHub: https://github.com/nitinchahar13
