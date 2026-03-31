@@ -6,7 +6,7 @@ Btech cse @ VIT Bhopal and I am a passionate engineering student currently pursu
 ## 🧑‍💻 Tech Stack
 - 💻 Python  
 - 💻 C++ (Learning)  
-- 🌐 Basic Web Development (HTML)  
+- 🌐 Basic Web Development 
 
 ## 🚀 What I'm Learning
 - Data Structures and Algorithms  
